@@ -7,6 +7,8 @@ const AuthContext = createContext();
 
 export const useAuth = () => useContext(AuthContext);
 
+axios.defaults.baseURL = 'https://realestate-7k99.onrender.com';
+
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [token, setToken] = useState(localStorage.getItem('token'));
